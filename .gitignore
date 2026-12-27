@@ -5,6 +5,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 # 一時ファイル・作業用フォルダ
+_*
 tmp/
 etc/
 .claude/
