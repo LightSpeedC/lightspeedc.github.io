@@ -1,7 +1,7 @@
 LightSpeedC
 ===========
 
-> 📅 作成: 2026-08-27 / 更新: 2026-11-01
+> 📅 作成: 2026-08-27 / 更新: 2026-12-27
 
 LightSpeedC の GitHub Pages リポジトリです。他のプロジェクトが公開した資料を、トップページ（`docs/index.html`）の一覧に載せています。掲載は、ai-chat-lite で届く依頼を受けて行います。
 
@@ -81,6 +81,10 @@ package.json         ローカル確認用の依存定義
 run.cmd              ローカル確認の起動スクリプト
 README.md            この文書
 ```
+
+## 課題
+
+課題は `notes/40_issues/items/` に 1 件 1 ファイルで置き、`issue` コマンドで読み書きします。一覧は `issue view` で開きます。移行前の記録は [issues-legacy.html](notes/40_issues/issues-legacy.html) に残しています。
 
 ## ローカルでの確認
 
